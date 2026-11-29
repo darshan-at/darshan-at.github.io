@@ -57,7 +57,12 @@ window.onload = function () {
     document.body.appendChild(css);
 };
 
-/*Navigation Bar Active Button*/
+/*Close the mobile menu after choosing a section*/
+$(".navbar-nav .nav-link").on("click", function () {
+    $("#navbarToggler").collapse("hide");
+});
+
+/*Navigation Bar Logo Hover*/
 var logo = $(".navbar-brand");
 $(".navbar-brand").mouseover(function () {
     logo[0].src = "images/laptop-memoji.png";

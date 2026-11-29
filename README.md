@@ -4,6 +4,7 @@ A static Portfolio made using HTML, CSS, JS and Bootstrap.
 - Responsive Design (Mobile Friendly)
 - Hover Animations
 - Single Page Website
+- Experience, Education, Skills and Projects sections
 
 # Screenshots
-![alt text](https://github.com/darshan-at/Darshan-portfolio/blob/main/images/portfolio_img.png)
+![alt text](images/portfolio_img.png)
